@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agenttoamplifier86.github.io/baldurs-gate-3-save-editor/sitemap.xml
